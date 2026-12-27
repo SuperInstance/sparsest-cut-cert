@@ -1,0 +1,15 @@
+[package]
+name = "sparsest-cut-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Sparsest-cut/conductance certificates: Cheeger bracket [lambda2/2, sweep-cut upper] with witness set, exact brute-force audit for n<=22, distributed gossip eigenvalue estimation with message receipts. Zero dependencies."
+repository = "https://github.com/SuperInstance/sparsest-cut-cert"
+homepage = "https://github.com/SuperInstance/sparsest-cut-cert"
+documentation = "https://docs.rs/sparsest-cut-cert"
+readme = "README.md"
+keywords = ["sparsest-cut", "conductance", "cheeger", "spectral", "graph"]
+categories = ["algorithms", "mathematics", "science"]
+
+[dependencies]
